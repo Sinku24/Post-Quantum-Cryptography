@@ -1,0 +1,283 @@
+% BibTeX Citation File for PQC Benchmark Suite
+% Use this file to cite this project in your thesis or research papers
+
+% Main Project Citation
+@misc{pqc_benchmark_suite_2024,
+  author       = {{Arab Open University}},
+  title        = {{PQC Benchmark Suite: Comprehensive Performance Analysis of NIST-Standardized ML-KEM and ML-DSA Algorithms}},
+  year         = {2024},
+  month        = {October},
+  howpublished = {\url{https://github.com/yourusername/pqc-benchmark}},
+  note         = {Bachelor Graduation Project, Arab Open University},
+  keywords     = {Post-Quantum Cryptography, ML-KEM, ML-DSA, Kyber, Dilithium, Benchmarking, Performance Analysis}
+}
+
+% Alternative format for thesis citation
+@mastersthesis{pqc_benchmark_thesis_2024,
+  author  = {{Your Name}},
+  title   = {{Performance Analysis of NIST-Standardized Post-Quantum Cryptographic Algorithms: ML-KEM and ML-DSA}},
+  school  = {Arab Open University},
+  year    = {2024},
+  type    = {Bachelor's Thesis},
+  address = {Saudi Arabia},
+  month   = {October},
+  note    = {Comprehensive benchmarking suite with statistical analysis and use-case recommendations}
+}
+
+% Software Citation (for code repository)
+@software{pqc_benchmark_software_2024,
+  author       = {{Your Name}},
+  title        = {{PQC Benchmark Suite}},
+  year         = {2024},
+  publisher    = {GitHub},
+  version      = {1.0.0},
+  url          = {https://github.com/yourusername/pqc-benchmark},
+  note         = {Open-source benchmarking framework for post-quantum cryptography}
+}
+
+% ============================================
+% NIST Standards (Primary References)
+% ============================================
+
+@techreport{nist_fips203_2024,
+  author      = {{National Institute of Standards and Technology}},
+  title       = {{FIPS 203: Module-Lattice-Based Key-Encapsulation Mechanism Standard}},
+  institution = {U.S. Department of Commerce},
+  year        = {2024},
+  month       = {August},
+  type        = {Federal Information Processing Standards Publication},
+  url         = {https://csrc.nist.gov/pubs/fips/203/final},
+  note        = {Final standard for ML-KEM (Kyber)}
+}
+
+@techreport{nist_fips204_2024,
+  author      = {{National Institute of Standards and Technology}},
+  title       = {{FIPS 204: Module-Lattice-Based Digital Signature Standard}},
+  institution = {U.S. Department of Commerce},
+  year        = {2024},
+  month       = {August},
+  type        = {Federal Information Processing Standards Publication},
+  url         = {https://csrc.nist.gov/pubs/fips/204/final},
+  note        = {Final standard for ML-DSA (Dilithium)}
+}
+
+@techreport{nist_fips205_2024,
+  author      = {{National Institute of Standards and Technology}},
+  title       = {{FIPS 205: Stateless Hash-Based Digital Signature Standard}},
+  institution = {U.S. Department of Commerce},
+  year        = {2024},
+  month       = {August},
+  type        = {Federal Information Processing Standards Publication},
+  url         = {https://csrc.nist.gov/pubs/fips/205/final},
+  note        = {Final standard for SLH-DSA (SPHINCS+)}
+}
+
+% ============================================
+% Original Algorithm Papers
+% ============================================
+
+@inproceedings{kyber_2018,
+  author    = {Bos, Joppe and Ducas, L{\'e}o and Kiltz, Eike and Lepoint, Tancr{\`e}de and Lyubashevsky, Vadim and Schanck, John M. and Schwabe, Peter and Seiler, Gregor and Stehl{\'e}, Damien},
+  title     = {{CRYSTALS-Kyber: A CCA-Secure Module-Lattice-Based KEM}},
+  booktitle = {2018 IEEE European Symposium on Security and Privacy (EuroS\&P)},
+  year      = {2018},
+  pages     = {353--367},
+  doi       = {10.1109/EuroSP.2018.00032},
+  url       = {https://pq-crystals.org/kyber/}
+}
+
+@inproceedings{dilithium_2018,
+  author    = {Ducas, L{\'e}o and Kiltz, Eike and Lepoint, Tancr{\`e}de and Lyubashevsky, Vadim and Schwabe, Peter and Seiler, Gregor and Stehl{\'e}, Damien},
+  title     = {{CRYSTALS-Dilithium: A Lattice-Based Digital Signature Scheme}},
+  booktitle = {IACR Transactions on Cryptographic Hardware and Embedded Systems},
+  year      = {2018},
+  volume    = {2018},
+  number    = {1},
+  pages     = {238--268},
+  doi       = {10.13154/tches.v2018.i1.238-268},
+  url       = {https://pq-crystals.org/dilithium/}
+}
+
+% ============================================
+% Related Benchmarking Studies
+% ============================================
+
+@inproceedings{pqm4_2019,
+  author    = {Kannwischer, Matthias J. and Rijneveld, Joost and Schwabe, Peter and Stebila, Douglas and Wiggers, Thom},
+  title     = {{PQM4: Testing and Benchmarking NIST PQC on ARM Cortex-M4}},
+  booktitle = {IACR Transactions on Cryptographic Hardware and Embedded Systems},
+  year      = {2019},
+  pages     = {1--52},
+  url       = {https://github.com/mupq/pqm4}
+}
+
+@inproceedings{sikeridis_tls_2020,
+  author    = {Sikeridis, Dimitrios and Kampanakis, Panos and Devetsikiotis, Michael},
+  title     = {{Post-Quantum Authentication in TLS 1.3: A Performance Study}},
+  booktitle = {Proceedings of the 27th Annual Network and Distributed System Security Symposium (NDSS)},
+  year      = {2020},
+  doi       = {10.14722/ndss.2020.24203}
+}
+
+@inproceedings{crockett_hybrid_2019,
+  author    = {Crockett, Eric and Paquin, Christian and Stebila, Douglas},
+  title     = {{Prototyping Post-Quantum and Hybrid Key Exchange and Authentication in TLS and SSH}},
+  booktitle = {Proceedings of the 2019 ACM SIGSAC Conference on Computer and Communications Security},
+  year      = {2019},
+  pages     = {1--15},
+  doi       = {10.1145/3338500.3360309}
+}
+
+% ============================================
+% Implementation Libraries
+% ============================================
+
+@misc{liboqs_2024,
+  author       = {{Open Quantum Safe Project}},
+  title        = {{liboqs: C library for quantum-resistant cryptographic algorithms}},
+  year         = {2024},
+  publisher    = {GitHub},
+  url          = {https://github.com/open-quantum-safe/liboqs},
+  note         = {Version 0.11.0+}
+}
+
+@misc{liboqs_python_2024,
+  author       = {{Open Quantum Safe Project}},
+  title        = {{liboqs-python: Python wrapper for liboqs}},
+  year         = {2024},
+  publisher    = {GitHub},
+  url          = {https://github.com/open-quantum-safe/liboqs-python}
+}
+
+@misc{pqclean_2024,
+  author       = {{PQClean Project}},
+  title        = {{PQClean: Clean, portable, tested implementations of post-quantum cryptography}},
+  year         = {2024},
+  publisher    = {GitHub},
+  url          = {https://github.com/pqclean/pqclean}
+}
+
+% ============================================
+% Foundational Cryptography Papers
+% ============================================
+
+@inproceedings{shor_1994,
+  author    = {Shor, Peter W.},
+  title     = {{Algorithms for Quantum Computation: Discrete Logarithms and Factoring}},
+  booktitle = {Proceedings 35th Annual Symposium on Foundations of Computer Science},
+  year      = {1994},
+  pages     = {124--134},
+  doi       = {10.1109/SFCS.1994.365700}
+}
+
+@inproceedings{grover_1996,
+  author    = {Grover, Lov K.},
+  title     = {{A Fast Quantum Mechanical Algorithm for Database Search}},
+  booktitle = {Proceedings of the Twenty-Eighth Annual ACM Symposium on Theory of Computing},
+  year      = {1996},
+  pages     = {212--219},
+  doi       = {10.1145/237814.237866}
+}
+
+@article{regev_lwe_2005,
+  author  = {Regev, Oded},
+  title   = {{On Lattices, Learning with Errors, Random Linear Codes, and Cryptography}},
+  journal = {Journal of the ACM},
+  year    = {2005},
+  volume  = {56},
+  number  = {6},
+  pages   = {1--40},
+  doi     = {10.1145/1568318.1568324}
+}
+
+% ============================================
+% Survey and Overview Papers
+% ============================================
+
+@article{bernstein_pqc_2017,
+  author  = {Bernstein, Daniel J. and Lange, Tanja},
+  title   = {{Post-Quantum Cryptography}},
+  journal = {Nature},
+  year    = {2017},
+  volume  = {549},
+  pages   = {188--194},
+  doi     = {10.1038/nature23461}
+}
+
+@techreport{nist_round3_report_2022,
+  author      = {Alagic, Gorjan and Apon, Daniel and Cooper, David and Dang, Quynh and Dang, Thinh and Kelsey, John and Lichtinger, Jacob and Liu, Yi-Kai and Miller, Carl and Moody, Dustin and Peralta, Rene and Perlner, Ray and Robinson, Angela and Smith-Tone, Daniel and Alperin-Sheriff, Jacob},
+  title       = {{Status Report on the Third Round of the NIST Post-Quantum Cryptography Standardization Process}},
+  institution = {National Institute of Standards and Technology},
+  year        = {2022},
+  type        = {NIST IR 8413},
+  doi         = {10.6028/NIST.IR.8413}
+}
+
+% ============================================
+% Industry and Standards
+% ============================================
+
+@techreport{nsa_cnsa2_2022,
+  author      = {{National Security Agency}},
+  title       = {{Commercial National Security Algorithm Suite 2.0 (CNSA 2.0)}},
+  institution = {NSA Cybersecurity},
+  year        = {2022},
+  month       = {September},
+  url         = {https://media.defense.gov/2022/Sep/07/2003071834/-1/-1/0/CSA_CNSA_2.0_ALGORITHMS_.PDF}
+}
+
+@misc{cloudflare_pqc_2022,
+  author       = {Sullivan, Nick and Stebila, Douglas and Kiefer, Franziskus},
+  title        = {{The TLS Post-Quantum Experiment}},
+  year         = {2022},
+  publisher    = {Cloudflare Blog},
+  url          = {https://blog.cloudflare.com/the-tls-post-quantum-experiment/}
+}
+
+% ============================================
+% Statistical and Benchmarking Methods
+% ============================================
+
+@book{jain_performance_1991,
+  author    = {Jain, Raj},
+  title     = {{The Art of Computer Systems Performance Analysis: Techniques for Experimental Design, Measurement, Simulation, and Modeling}},
+  publisher = {Wiley},
+  year      = {1991},
+  isbn      = {978-0471503361}
+}
+
+@article{georges_statistically_2007,
+  author  = {Georges, Andy and Buytaert, Dries and Eeckhout, Lieven},
+  title   = {{Statistically Rigorous Java Performance Evaluation}},
+  journal = {ACM SIGPLAN Notices},
+  year    = {2007},
+  volume  = {42},
+  number  = {10},
+  pages   = {57--76},
+  doi     = {10.1145/1297027.1297033}
+}
+
+% ============================================
+% Example Usage in Your Thesis
+% ============================================
+
+% In your thesis, cite as follows:
+%
+% Introduction:
+% "This work presents a comprehensive benchmarking suite for NIST-standardized 
+%  post-quantum algorithms ML-KEM~\cite{nist_fips203_2024} and 
+%  ML-DSA~\cite{nist_fips204_2024}."
+%
+% Related Work:
+% "Previous benchmarking studies such as PQM4~\cite{pqm4_2019} and 
+%  Sikeridis et al.~\cite{sikeridis_tls_2020} have evaluated post-quantum 
+%  algorithms, but lack comprehensive statistical analysis."
+%
+% Methodology:
+% "We use the Open Quantum Safe library~\cite{liboqs_2024} for algorithm 
+%  implementations, following statistical best practices~\cite{georges_statistically_2007}."
+%
+% Background:
+% "The quantum threat to classical cryptography was demonstrated by 
+%  Shor~\cite{shor_1994} and Grover~\cite{grover_1996}, necessitating 
+%  post-quantum alternatives~\cite{bernstein_pqc_2017}."
